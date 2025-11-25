@@ -3,25 +3,53 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>u1-w1-d2</title>
+    <meta name="description" content="Primi passi operativi per creare un modello di pagina HTML per un post. Scopri come iniziare in modo facile!" />
+    <title>Sviluppo di una pagina web- Blog Epicode</title>
   </head>
+  <style>
+    h1 {
+      width: max-content;
+      margin-inline: auto;
+      margin-top: 40px;
+      margin-bottom: 40px;
+    }
 
+    footer {
+      margin-top: 50px;
+    }
+
+    .tabella {
+      margin-top: 30px;
+      margin-bottom: 30px;
+    }
+
+    #table {
+      border-collapse: collapse;
+      border: 2px solid black;
+    }
+
+    td {
+      border: 2px solid black;
+    }
+    th {
+      border: 2px solid black;
+    }
+  </style>
   <header>
     <img src="./logo.svg" alt="Logo Epicode" width="150" />
-
-    <a href="#">Home</a>
-    <a href="#">Articoli</a>
-    <a href="#">Lavora con noi</a>
-
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Articoli</a>
+      <a href="#">Lavora con noi</a>
+    </nav>
     <h1>Epicode - Il blog dei developers</h1>
-    <h2>Sviluppo di una pagina web</h2>
-    <h4>Primi passi operativi per creare un modello di pagina HTML per un post. Scopri come iniziare in modo facile!</h4>
   </header>
   <body>
     <main>
+      <h2 style="margin-bottom: 1px">Come creare un template per i post</h2>
+      <h6 style="margin-top: 1px">di Mario Rossi- pubblicato il 25-10-2020</h6>
+
       <article>
-        <h3>Come creare un template per i post</h3>
-        <h6>di Mario Rossi- pubblicato il 25-10-2020</h6>
         <p>
           La prima cosa da fare è suddividere in blocchi logici la pagina, identificando le parti comuni da applicare a tutte le pagine. Le varie aree saranno
           quindi suddivise in:
@@ -36,7 +64,7 @@
           </ul>
         </div>
 
-        <h5>Formattazione del codice</h5>
+        <h4>Formattazione del codice</h4>
 
         <div>
           Il testo dell'articolo dovrà essere formattato per identificare tutte le parti da selezionare con i CSS. Perciò i passi saranno:
@@ -48,10 +76,10 @@
           L'applicazione di stili CSS è cresciuta negli anni fino a raggiungere la diffusione pressoché totale.
         </div>
 
-        <div>
-          <table>
+        <div class="tabella">
+          <table id="table">
             <caption>
-              Diffusione dei CSS
+              <b> Diffusione dei CSS</b>
             </caption>
             <thead>
               <tr>
@@ -89,7 +117,7 @@
             </tbody>
           </table>
         </div>
-        <div>
+        <div style="margin-bottom: 20px">
           Un test di validazione potrà essere fatto tramite il tool online <a href="https://epicode.com/it/" target="_blank">LINK ESTERNO</a>dedicato allo
           scopo. Una volta ottimizzato il tutto, avremo raggiunto il nostro obiettivo ed essere stati dei veri developers come loro:
         </div>
@@ -106,17 +134,17 @@
           ></iframe>
         </div>
       </article>
-      <form onsubmit="alert('Form inviato')">
-        <h5>Vuoi rimanere aggiornato su altre novità del blog? Iscriviti alla nostra newsletter:</h5>
+      <form onsubmit="alert('Form inviato')" style="margin-top: 40px">
+        <h4 style="margin-top: 100px">Vuoi rimanere aggiornato su altre novità del blog? Iscriviti alla nostra newsletter:</h4>
         <label for="email"> Inserisci la tua email:</label>
         <input id="email" type="email" placeholder="email@gmail.com" required />
         <button type="submit">Invia!</button>
       </form>
     </main>
     <section>
-      <h5>Articoli correlati</h5>
+      <h4>Articoli correlati</h4>
       <div>
-        <div>
+        <div style="margin-top: 10px">
           <a href="https://www.google.com/">Validare il codice HTML</a>
         </div>
         <div>Categoria: Develop</div>
@@ -136,7 +164,9 @@
       <div>Data: 30-09-2020</div>
     </section>
   </body>
+
   <footer>
+    <hr />
     <p>Blog Epicode &copy 2023</p>
     <p>Testata online di Mario Rossi, registrata con prot. n.213/2018 - via Luigi Einaudi 2 - Milano. P.IVA 00112233</p>
     <a href="mailto:info@epicode.school ">info@epicode.school </a>
